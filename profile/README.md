@@ -30,8 +30,8 @@ This README is the landing page for the [Topsakal-Lab GitHub Organization](https
 
 (In progress! If you want to be added to the list, please reach out to one of the grad students)
 
-|     |     |     |     |     |     |     |
-| --- | --- | --- | --- | --- | --- | --- |
+|     |     |     |     |     |     |
+| --- | --- | --- | --- | --- | --- |
 | [LC-Linkous](https://github.com/LC-Linkous)| [jonathan46000](https://github.com/jonathan46000)| [Dollarhyde](https://github.com/Dollarhyde)| [suchemj](https://github.com/suchemj)| [sarahhejohnson](https://github.com/sarahhejohnson)| [agnunnally](https://github.com/agnunnally)|
 | [Dysonkm](https://github.com/Dysonkm)| [RE-Ayala](https://github.com/RE-Ayala)| [anturny](https://github.com/anturny)| [senem584](https://github.com/senem584)| [wallacelr2](https://github.com/wallacelr2)| [djskriv](https://github.com/djskriv)|
 | [scumquat](https://github.com/scumquat)| [MaxHofmeyer](https://github.com/MaxHofmeyer)| [justaver](https://github.com/justaver)| [Mjoseph03](https://github.com/Mjoseph03)| [yarah-yma1](https://github.com/yarah-yma1)| [ebrill820](https://github.com/ebrill820)|
@@ -45,7 +45,7 @@ This README is the landing page for the [Topsakal-Lab GitHub Organization](https
 We are always open to feedback and collaboration! Feel free to contact us:
 
 - 📧 Email us at [engrrflab@vcu.edu](mailto:engrrflab@vcu.edu)
-- 🌐 [Visit our website - to be updated](https://www.organization-website.com)
+- 🌐 [Interested in our Undergrad Research Team? Visit our VCU VIP page - Medical Device Development and Prototyping](https://vip.vcu.edu/medical-devices/)
 
 
 
