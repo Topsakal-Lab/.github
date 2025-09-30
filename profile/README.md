@@ -16,6 +16,8 @@ This README is the landing page for the [Topsakal-Lab GitHub Organization](https
 <br>
 
 ##  📄 Some of our Recent Publications 📚
+- S. Johnson and E. Topsakal, "Performance of Screen-Printed Wearable Antennas," 2025 IEEE International Workshop on Antenna Technology (iWAT), Cocoa Beach, FL, USA, 2025, pp. 1-3, doi: 10.1109/iWAT64079.2025.10931157.
+- M. Suche and E. Topsakal, "A Reconfigurable Intelligent Surface Using Transparent Conductive Oxide," 2025 United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM), Boulder, CO, USA, 2025, pp. 295-295, doi: 10.23919/USNC-URSINRSM66067.2025.10906836.
 -  M. Suche, L. Linkous and E. Topsakal, "Textile RFIDs for Healthcare Applications," 2024 United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM), Boulder, CO, USA, 2024, pp. 143-144, doi: 10.23919/USNC-URSINRSM60317.2024.10464636.
 - J. Lundquist, L. Linkous, MKE. Piper, Z. Sickey, K. Zimmet, I. Mendoza, S. Suresh, and E. Topsakal, "Textile-Based Inkjet-Printed RFIDs: Exploring wearable antennas in the real world," in IEEE Antennas and Propagation Magazine, vol. 66, no. 1, pp. 50-62, Feb. 2024, doi:10.1109/MAP.2023.3334671.
 - M. Suche and E. Topsakal, "Optically Transparent Materials for 5G High-Band," 2023 7th International Electromagnetic Compatibility Conference (EMC Turkiye), İstanbul, Turkiye, 2023, pp. 1-5, doi: 10.1109/EMCTurkiye59424.2023.10287424.
