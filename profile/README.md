@@ -1,6 +1,6 @@
 # Topsakal Lab — RF & Medical Device Research at VCU 📡
 
-We are a research group led by [Dr. Erdem Topsakal](https://egr.vcu.edu/directory/erdem.topsakal/) in the College of Engineering at Virginia Commonwealth University in Richmond, VA. This GitHub organization is where the lab organizes its code.
+We are a research group led by [Dr. Erdem Topsakal](https://egr.vcu.edu/directory/erdem.topsakal/) ([Google Scholar](https://scholar.google.com/citations?user=4F6MUO4AAAAJ&hl=en)) in the College of Engineering at Virginia Commonwealth University in Richmond, VA. This GitHub organization is where the lab organizes its code.
 
 ## 🔬 Research Areas
 
@@ -14,7 +14,10 @@ Our work centers on medical and RF applications, including:
 
 ## 📚 Selected Publications
 
-<!-- Add new papers at the top. Link the DOI as https://doi.org/<doi> -->
+<!-- Grad students: add papers you want to highlight at the top, newest first.
+     Format: Authors, "Title," *Venue*, location, year, pages. [doi:XXX](https://doi.org/XXX) -->
+
+A few highlights chosen by our students. For the full list, see [Dr. Topsakal's Google Scholar profile](https://scholar.google.com/citations?user=4F6MUO4AAAAJ&hl=en).
 
 - S. Johnson and E. Topsakal, "Performance of Screen-Printed Wearable Antennas," *2025 IEEE International Workshop on Antenna Technology (iWAT)*, Cocoa Beach, FL, USA, 2025, pp. 1–3. [doi:10.1109/iWAT64079.2025.10931157](https://doi.org/10.1109/iWAT64079.2025.10931157)
 - M. Suche and E. Topsakal, "A Reconfigurable Intelligent Surface Using Transparent Conductive Oxide," *2025 USNC-URSI National Radio Science Meeting (NRSM)*, Boulder, CO, USA, 2025, p. 295. [doi:10.23919/USNC-URSINRSM66067.2025.10906836](https://doi.org/10.23919/USNC-URSINRSM66067.2025.10906836)
@@ -41,7 +44,7 @@ Contributed and not listed? Reach out to one of the grad students to be added.
 
 We're always open to feedback and collaboration.
 
-- 📧 Email: [etopsakal@vcu.edu](mailto:etopsakal@vcu.edu)
+- 📧 Email: [engrrflab@vcu.edu](mailto:engrrflab@vcu.edu)
 - 🎓 Undergrads: join our VIP team, [Medical Device Development and Prototyping](https://vip.vcu.edu/medical-devices/)
 
 **Current lab members:** to get access to the lab's repositories, ask one of the grad students.
